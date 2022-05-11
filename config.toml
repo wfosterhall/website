@@ -82,7 +82,7 @@ childsrc = ["'self'"]
 fontsrc = ["'self'", "https://fonts.gstatic.com", "https://cdn.jsdelivr.net/"]
 formaction = ["'self'"]
 framesrc = ["'self'"]
-imgsrc = ["'self'"]
+imgsrc = ["'self'", "www.googletagmanager.com"]
 objectsrc = ["'none'"]
 stylesrc = [
   "'self'",
@@ -90,10 +90,10 @@ stylesrc = [
   "https://fonts.googleapis.com/",
   "https://cdn.jsdelivr.net/"
 ]
-scriptsrc = ["'self'", "'unsafe-inline'", "https://www.google-analytics.com", "www.googletagmanager.com"]
+scriptsrc = ["'self'", "'unsafe-inline'", "https://www.google-analytics.com", "https://www.googletagmanager.com"]
 prefetchsrc = ["'self'"]
 # # connect-src directive – defines valid targets for to XMLHttpRequest (AJAX), WebSockets or EventSource
-connectsrc = ["'self'", "https://www.google-analytics.com", "www.googletagmanager.com"]
+connectsrc = ["'self'", "https://www.google-analytics.com", "https://www.googletagmanager.com"]
 
 [taxonomies]
 category = "categories"
