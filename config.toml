@@ -1,4 +1,4 @@
-baseURL = "http://www.example.com"
+baseURL = "http://wfosterhall.me"
 title = "wfosterhall"
 theme = "hugo-coder"
 languageCode = "en"
@@ -13,12 +13,12 @@ enableEmoji = true
 
 [params]
 author = "wfosterhall"
-description = "John Doe's personal website"
+description = "wfosterhall personal website"
 keywords = "blog,developer,personal"
-info = ["Full Stack DevOps", "Magician"]
+info = ["Robotics Engineer", "PhD Candidate"]
 avatarURL = "images/avatar.jpg"
 #gravatar = "john.doe@example.com"
-footerContent = "Enter a text here."
+footerContent = "<i>In progress<i>"
 dateFormat = "January 2, 2006"
 hideFooter = false
 hideCredits = false
@@ -33,7 +33,7 @@ rtl = false
 # "auto" (use preference set by browser)
 # "dark" (dark background, light foreground)
 # "light" (light background, dark foreground) (default)
-colorScheme = "auto"
+colorScheme = "dark"
 # Hide the toggle button, along with the associated vertical divider
 hideColorSchemeToggle = false
 # Series see also post count
@@ -41,7 +41,7 @@ maxSeeAlsoItems = 5
 # Enable Twemoji
 enableTwemoji = false
 # Custom CSS
-customCSS = []
+customCSS = ["css/details.css"]
 # Custom SCSS
 customSCSS = []
 # Custom JS
@@ -72,9 +72,9 @@ math = true
 # siteID = "ABCDE" # Default value is "1", overwrite this if you are cloud-hosting
 # serverURL = "analytics.example.com" # For cloud-hosting, use provided URL, e.g. example.matomo.cloud
 
-# If you want to use Google Tag Manager(https://analytics.google.com/) for analytics, add this section
-# [params.googleTagManager]
-# id = "gid"
+#If you want to use Google Tag Manager(https://analytics.google.com/) for analytics, add this section
+[params.googleTagManager]
+id = "G-MX89H7KN60"
 
 # If you want to implement a Content-Security-Policy, add this section
 # [params.csp]
@@ -105,39 +105,39 @@ author = "authors"
 name = "Github"
 icon = "fa fa-github"
 weight = 1
-url = "https://github.com/johndoe/"
+url = "https://github.com/wfosterhall/"
 
-[[params.social]]
-name = "Gitlab"
-icon = "fa fa-gitlab"
-weight = 2
-url = "https://gitlab.com/johndoe/"
+# [[params.social]]
+# name = "Gitlab"
+# icon = "fa fa-gitlab"
+# weight = 2
+# url = "https://gitlab.com/johndoe/"
 
-[[params.social]]
-name = "Twitter"
-icon = "fa fa-twitter"
-weight = 3
-url = "https://twitter.com/johndoe/"
+# [[params.social]]
+# name = "Twitter"
+# icon = "fa fa-twitter"
+# weight = 3
+# url = "https://twitter.com/johndoe/"
 
 [[params.social]]
 name = "LinkedIn"
 icon = "fa fa-linkedin"
 weight = 4
-url = "https://www.linkedin.com/in/johndoe/"
+url = "https://www.linkedin.com/in/wfosterhall/"
 
-[[params.social]]
-name = "Medium"
-icon = "fa fa-medium"
-weight = 5
-url = "https://medium.com/@johndoe"
+# [[params.social]]
+# name = "Medium"
+# icon = "fa fa-medium"
+# weight = 5
+# url = "https://medium.com/@johndoe"
 
-[[params.social]]
-name = "RSS"
-icon = "fa fa-rss"
-weight = 6
-url = "https://myhugosite.com/index.xml"
-rel = "alternate"
-type = "application/rss+xml"
+# [[params.social]]
+# name = "RSS"
+# icon = "fa fa-rss"
+# weight = 6
+# url = "https://myhugosite.com/index.xml"
+# rel = "alternate"
+# type = "application/rss+xml"
 
 [languages.en]
 languageName = ":uk:"

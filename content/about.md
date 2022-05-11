@@ -1,25 +1,54 @@
 +++
-title = "About"
-description = "Hugo, the world's fastest framework for building websites"
+title = "About Me"
+description = "About me Page"
 date = "2019-02-28"
-aliases = ["about-us", "about-hugo", "contact"]
+aliases = ["about-us", "about-me", "contact"]
 author = "Hugo Authors"
 +++
 
-Written in Go, Hugo is an open source static site generator available under the [Apache Licence 2.0.](https://github.com/gohugoio/hugo/blob/master/LICENSE) Hugo supports TOML, YAML and JSON data file types, Markdown and HTML content files and uses shortcodes to add rich content. Other notable features are taxonomies, multilingual mode, image processing, custom output formats, HTML/CSS/JS minification and support for Sass SCSS workflows.
+Hi, welcome to my website. I am a mechatronics/robotics engineer located in Adelaide, Australia.
+This is a hosted resume/portfolio and serves as a place for me to write about some of my projects.
 
-Hugo makes use of a variety of open source projects including:
+## Experience
 
-* https://github.com/yuin/goldmark
-* https://github.com/alecthomas/chroma
-* https://github.com/muesli/smartcrop
-* https://github.com/spf13/cobra
-* https://github.com/spf13/viper
+---
 
-Hugo is ideal for blogs, corporate websites, creative portfolios, online magazines, single page applications or even a website with thousands of pages.
+{{< details "### The International Space University" >}}
 
-Hugo is for people who want to hand code their own website without worrying about setting up complicated runtimes, dependencies and databases.
+- Southern Hemisphere Space Studies Program *(2022)*
+  - Team Project title: ***Test case: optimize lunar outpost specifications.***
+    - [Read more]({{<ref "posts/SHSSP-TP.md">}})
+{{< /details >}}
 
-Websites built with Hugo are extremely fast, secure and can be deployed anywhere including, AWS, GitHub Pages, Heroku, Netlify and any other hosting provider.
+---
 
-Learn more and contribute on [GitHub](https://github.com/gohugoio).
+{{< details "### University of Adelaide" >}}
+
+#### Education
+
+- Ph.D in Mechanical Engineering *(2021 - Current)*
+  - Project title: ***Soft robotics for lunar and planetary missions.***
+
+- Bachelor of Mechatronic Engineering. First Class Honours *(2016 - 2020)*
+  - Thesis title: ***Bio-inspired pollination robot.***
+    - [Read more]({{<ref "/posts/bioinspired-pollination-robot.md">}})
+
+- Bachelor of Computer Sciences *(2016 - 2020)*
+
+#### Employment
+
+- Casual Research Academic *(2021 - 2022)*
+  - Working with the Robotics and Automation Research Group and the Waite Institute on commissioning an autonomous tractor and the development of systems for robotic operation.
+- Teaching Assistant *(2019 - 2022)*
+  - Modern Control Systems, Advanced Digital Control, Microcontroller Programming, Design Practice.
+
+#### Activities
+
+- Australian Rover Challenge - Guest Judge *(2022)*
+- Adelaide Mechanical Engineering Student Society - Student Member *(2018 - 2022)*
+- Adelaide University Engineering Society - Pubcrawl Enthusiast *(2016 - 2021)*
+- Adelaide University Boat Club - Rower, Member of the Committee and Treasurer *(2015 - 2020)*
+- Adelaide University Motorsport Team - Control Systems and Vehicle Dynamics *(2018-2019)*
+{{< /details >}}
+
+---
