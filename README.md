@@ -6,6 +6,24 @@ A simple and clean blog theme for [Hugo](https://gohugo.io/).
 
 ![](https://github.com/luizdepra/hugo-coder/blob/master/images/screenshot.png)
 
+## Build
+
+Run
+
+```
+hugo
+```
+
+to build.
+
+or
+
+```
+hugo server
+```
+
+to deploy a live server.
+
 ## Live Demo
 
 See [here](https://hugo-coder.netlify.app/).
