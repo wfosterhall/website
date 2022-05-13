@@ -17,7 +17,7 @@ series = ["Projects"]
 aliases = ["migrate-from-jekyl"]
 +++
 {{< notice note >}}
-This game can be played [here](/Plaid).
+This game can be played [here](https://wfosterhall.github.io/Plaid/).
 {{< /notice >}}
 
 {{< figure src="/images/plaid/home.png" caption="Plaid, the Game" >}}
@@ -52,7 +52,7 @@ Some insight into our experience and planning for this project can be gained fro
 
 The game and source code can be found below.
 
-[Play Plaid](/Plaid)
+[Play Plaid](https://wfosterhall.github.io/Plaid/)
 
 [Plaid Source](https://github.com/reubenjamesbishop/Plaid)
 
