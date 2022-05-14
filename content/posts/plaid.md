@@ -24,7 +24,7 @@ This game can be played [here](https://wfosterhall.github.io/Plaid/).
 
 Plaid was a game created by myself and [@reubenjamesbishop](https://github.com/reubenjamesbishop) over a week in 2018 for the Adelaide University Game-Jam.
 In the game you play as a lumberjack trying to climb a beanstalk while navigating a maze.
-This was a very fun project and won the Peoples Choice category.
+This was a fun project and won the Peoples Choice category.
 
 {{< figure src="/images/plaid/level1.png" caption="Plaid Home" >}}
 
@@ -41,14 +41,6 @@ The overall aim of the game is to reach the highest level with the limited numbe
 
 The game features infinite procedurally generated levels and randomised clouds.
 The game was programmed entirely in javascript, running on threeJS and models were created and textured in blender.
-
-Some insight into our experience and planning for this project can be gained from some comments taken from the main js file.
-
-```js
-// refactor probably everything
-
-//lots of variables here
-```
 
 The game and source code can be found below.
 
