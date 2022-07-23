@@ -1,8 +1,11 @@
 +++
 author = "Me"
-title = "SHSSP Team Project"
+title = "ISU SHSSP Team Project"
 date = 2022-04-03
 description = "A summary of my team project completed as part of ISU's SHSSP."
+summary = "A summary of my team project completed as part of ISU's SHSSP."
+cover_image = ""
+featured_image = ""
 tags = [
     "Python",
     "Mapping",
@@ -15,7 +18,7 @@ categories = [
     "Space"
 ]
 series = ["Projects"]
-aliases = ["migrate-from-jekyl"]
+aliases = []
 +++
 
 {{< notice tip >}}

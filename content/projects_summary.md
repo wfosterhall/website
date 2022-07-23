@@ -1,6 +1,6 @@
 +++
 title = "Projects"
-slug = "projects"
+slug = "project-summary"
 +++
 
 ---
@@ -24,7 +24,7 @@ Publication:
 
 - [Effect of Flapping-Frequency on Attitude Estimation of a Tailless Flapping-Wing Micro Air Vehicle (2020) - Australasian Conference on Robotics and Automation (ACRA)](https://hdl.handle.net/2440/130709)
 
-[Read more]({{<ref "/posts/bioinspired-pollination-robot.md">}})
+[Read more]({{<ref "/projects/bioinspired-pollination-robot.md">}})
 
 ## Supervision
 
@@ -63,7 +63,7 @@ I have mainly stuck to space projects as they are the most related to my PhD wor
 
 ***Test case: optimize lunar outpost specifications.***
 
-[Read More]({{< ref "/posts/SHSSP-TP.md" >}}).
+[Read More]({{< ref "/projects/SHSSP-TP.md" >}}).
 
 {{< /details >}}
 

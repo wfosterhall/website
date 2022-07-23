@@ -17,7 +17,7 @@ This is a hosted resume/portfolio and serves as a place for me to write about so
 
 - Southern Hemisphere Space Studies Program *(2022)*
   - Team Project title: ***Test case: optimize lunar outpost specifications.***
-    - [Read more]({{<ref "posts/SHSSP-TP.md">}})
+    - [Read more]({{<ref "projects/SHSSP-TP.md">}})
 {{< /details >}}
 
 ---
@@ -31,7 +31,7 @@ This is a hosted resume/portfolio and serves as a place for me to write about so
 
 - Bachelor of Mechatronic Engineering. First Class Honours *(2016 - 2020)*
   - Thesis title: ***Bio-inspired pollination robot.***
-    - [Read more]({{<ref "/posts/bioinspired-pollination-robot.md">}})
+    - [Read more]({{<ref "/projects/bioinspired-pollination-robot.md">}})
 
 - Bachelor of Computer Sciences *(2016 - 2020)*
 
