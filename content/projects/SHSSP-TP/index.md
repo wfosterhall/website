@@ -6,6 +6,7 @@ description = "A summary of my team project completed as part of ISU's SHSSP."
 summary = "A summary of my team project completed as part of ISU's SHSSP."
 cover_image = ""
 featured_image = ""
+website = "https://isulibrary.isunet.edu/index.php?lvl=notice_display&id=11454"
 tags = [
     "Python",
     "Mapping",
