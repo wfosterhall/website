@@ -9,8 +9,7 @@ featured_image = "banner.jpg"
 tags = [
     "Robotics",
     "Control",
-    "Python",
-    "Data Analysis"
+    "Python"
 ]
 categories = [
     "Projects",

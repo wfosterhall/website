@@ -1,6 +1,6 @@
 +++
 author = "Me"
-title = "ISU SHSSP Team Project"
+title = "Test case: optimize lunar outpost specifications"
 date = 2022-04-03
 description = "A summary of my team project completed as part of ISU's SHSSP."
 summary = "A summary of my team project completed as part of ISU's SHSSP."
@@ -10,8 +10,7 @@ website = "https://isulibrary.isunet.edu/index.php?lvl=notice_display&id=11454"
 tags = [
     "Python",
     "Mapping",
-    "Space",
-    "Data Analysis"
+    "Space"
 ]
 categories = [
     "Projects",
