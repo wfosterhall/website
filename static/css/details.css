@@ -14,7 +14,19 @@ details summary>* {
     display: inline;
 }
 
-
+@keyframes background_animation
+{
+    from {
+        /* transform: translate(-25%, -25%); */
+        transform: rotate(0deg);
+        
+    }
+    to {
+        /* transform: translate(25%, 25%); */
+        transform: rotate(360deg);
+        
+    }
+}
 
 .background-image {
     /* Set rules to fill background */
@@ -31,11 +43,12 @@ details summary>* {
     left: 0;
 
     z-index:-1;
-    filter: blur(4px);
     -webkit-filter: blur(4px);
 
-    filter: brightness(0.2);
-    
+    filter: brightness(0.2) blur(4px);
+    object-fit: cover;
+    scale: 2;
+    animation: background_animation 240s linear infinite;
   }
   
   @media screen and (max-width: 1024px) { /* Specific to this particular image */
@@ -44,4 +57,9 @@ details summary>* {
       margin-left: -512px;   /* 50% */
     }
   } 
-  
+
+  figure img{
+    background-color: rgba(255,255,255, 0.25);
+    padding: 5px;
+    content: '';
+  }
