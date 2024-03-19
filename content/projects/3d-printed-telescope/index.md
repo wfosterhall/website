@@ -18,5 +18,5 @@ series = ["Projects"]
 aliases = ["migrate-from-jekyl"]
 +++
 
-
 Images above are taken using a 3D Printed telescope.
+
