@@ -22,5 +22,4 @@ series = ["Projects"]
 aliases = ["migrate-from-jekyl"]
 +++
 
-
-*TBA*
+Image above shows our SITIA robotic tractor (right) compared to a retrofitted conventional vehicle (left).

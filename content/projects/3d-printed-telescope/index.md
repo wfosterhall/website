@@ -3,7 +3,7 @@ author = "Me"
 title = "3D Printed Telescope"
 date = 2022-05-01
 description = ""
-summary = "A fun project to build a 3D-printed telescope."
+summary = "A project to build a 3D-printed telescope."
 cover_image = "banner.jpg"
 featured_image = "banner.jpg"
 tags = [
@@ -18,5 +18,5 @@ series = ["Projects"]
 aliases = ["migrate-from-jekyl"]
 +++
 
+Images above are taken using a 3D Printed telescope.
 
-*TBA*

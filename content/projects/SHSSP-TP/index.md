@@ -20,12 +20,12 @@ categories = [
 series = ["Projects"]
 aliases = []
 +++
-
+<!-- 
 {{< notice tip >}}
 This page looks better in light mode, see bottom right corner.
-{{< /notice >}}
+{{< /notice >}} -->
 
-In January 2022 I was granted a scholarship by the SA Government to attend the [Southern Hemisphere Space Studies Program](https://www.isunet.edu/shssp/) hosted jointly by the University of South Australia and the International Space University. The program was a 6 week *live-in* intensive course which focused on giving a 'international, intercultural and interdisciplinary' perspective on the space industry. We were given lectures from experts in every topic that could relate to space, from space law and economics to history and engineering. These lectures were all given by experts in their fields, from agencies such as NASA and the ESA, from astronauts sharing their experiences and perspectives of earth from space to analogue astronauts who were researching habitation in space from earth.
+In January 2022 I was granted a scholarship by the South Australian Government to attend the [Southern Hemisphere Space Studies Program](https://www.isunet.edu/shssp/) hosted jointly by the University of South Australia and the International Space University. The program was a 6 week *live-in* intensive course which focused on giving a 'international, intercultural and interdisciplinary' perspective on the space industry. We were given lectures from experts in every topic that could relate to space, from space law and economics to history and engineering. These lectures were all given by experts in their fields, from agencies such as NASA and the ESA, from astronauts sharing their experiences and perspectives of earth from space to analogue astronauts who were researching habitation in space from earth.
 
 {{< figure src="/images/shssp/SHSSP_Timetable.png" caption="SHSSP22 Timetable ([ISU](https://www.isunet.edu/shssp/))" >}}
 

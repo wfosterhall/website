@@ -26,25 +26,22 @@ aliases = ["migrate-from-jekyl"]
 This page looks better in light mode, see bottom right corner.
 {{< /notice >}} -->
 For my honours/capstone project I worked in a team of four on a Bio-inspired Pollination Robot.
+We developed a bio-inspired Pollination Robot, based on the tailless FWMAV KU-Beetle developed at Konkuk University South Korea.
+The system consisted of 5 subsystems and was developed using a systems engineering approach.
 
-Designed a bio-inspired Pollination Robot, based on the tailless FWMAV KU-Beetle developed at Konkuk University South Korea.
+{{< figure src="/images/pollination/annotated_design.png" caption="An annotated CAD drawing of the Bioinspired Pollination Robot." >}}
 
-Validated the behaviour of the system.
-Flaps at ~20 Hz
-
-The system consisted of X subsystems and was developed using a systems engineering approach.
-
-What did we do:
+Key outcomes:
 
 - New rapid manufacturing method
-  - Using fibreglass PCB board
-  - Cut using a commercial rapid PCB manufacturing (pcbway)
+  - Mechanisms designed to use FR4 PCB Material
+  - Cut using a commercial rapid PCB manufacturing
 
-- hardware configuration
-  - minimising weight
+- Hardware configuration
+  - Minimising weight
   - Arduino BLE, built in IMU bluetooth
-  - motor driver and motor
-  - pitch roll and yaw servos
+  - Motor driver and motor
+  - Pitch roll and yaw servos
 
 - Prototype computer vision algorithm and demonstration for flower detection
   - Including separation of flower parts (stamen etc)
@@ -52,26 +49,27 @@ What did we do:
   - Transmitting to PC over radio
   - Using openCV to detect flowers
 
-- designed some simple control loops for stabilisation
+- Designed some simple control loops for stabilisation
   - basic system ID on step responses in each axis
   - research outcome: method for FF estimation using onboard sensors
 
 - Interfacing
   - Experimental setup
-    - test rigs
-    - what kind of tests were we doing.
-  - Design of program for serial comms and recording data.
-  - python, pyQT
+    - Test rigs
+  - Design of program for serial communication and recording data.
+  - Python, pyQT
   - This has served as a basis for future projects
 
 - Pollination Subsystem
-  - q tip soaked in special liquid
-  - attached to a small motor with an offset wheel
-  - vibrates the end of the tip at ~ 30 Hz, the same as a honey bee.
+  - Q-Tip soaked in salt-mixture
+  - Attached to a small motor with an offset wheel
+  - vibrates the end of the tip at ~ 30 Hz, the same as a honey bee!
 
-{{< figure src="/images/pollination/annotated_design.png" caption="An annotated CAD drawing of the Bioinspired Pollination Robot." >}}
+## Computer Vision
 
 {{< figure src="/images/pollination/manualCV.png" caption="Output from the Computer Vision subsystem." >}}
+
+## Wing design and CFD Simulations
 
 *Through numerical and CFD methods, four wing morphologies for a FW-MAV have been simulated and analysed. A simplified domain model was produced to simulate the flow environment caused by the flapping mechanics of a FW-MAV. The simplifications made were necessary to reduce the domain complexity and the solution time.*
 
@@ -82,6 +80,8 @@ What did we do:
 *Through these results, it is recommended to minimise the surface area parallel to the flow while maximising the area perpendicular to the flow to achieve optimal power efficiency. It is also necessary to conduct further experimentation and testing to verify the shape of the wing under the dynamic flow environments caused by the flapping mechanics of a FW-MAV.*
 
 {{< figure src="/images/pollination/CombinedStream12.JPG" caption="[@willktam](https://github.com/willktam)" >}}
+
+## Control and Sensing
 
 {{< figure src="/images/pollination/FF_Spectrum.png" caption="Readings from the systems onboard Inertial Measurement Unit (IMU) when flapping at 14Hz." >}}
 

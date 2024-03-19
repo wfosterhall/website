@@ -1,6 +1,7 @@
 +++
 title = "Projects"
 slug = "project-summary"
+draft = "true"
 +++
 
 ---
