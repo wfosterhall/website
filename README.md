@@ -2,6 +2,8 @@
 
 [![github pages](https://github.com/wfosterhall/website/actions/workflows/gh-pages.yml/badge.svg)](https://github.com/wfosterhall/website/actions/workflows/gh-pages.yml)
 
+Personal Website
+
 Using:
 
 A simple and clean blog theme for [Hugo](https://gohugo.io/).
